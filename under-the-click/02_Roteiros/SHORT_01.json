@@ -1,0 +1,16 @@
+{
+  "channel": "UNDER THE CLICK",
+  "title": "The Hidden Catch in a Free Trial",
+  "format": "short",
+  "language": "en-US",
+  "voice": "am_michael",
+  "segments": [
+    {"headline": "START FREE", "kicker": "THE BUTTON", "theme": "trial", "voice": "That free trial button might be hiding a future charge."},
+    {"headline": "DAY SEVEN", "kicker": "THE COUNTDOWN", "theme": "timer", "voice": "Here's the catch. Many trials become paid subscriptions automatically when the deadline passes."},
+    {"headline": "DO NOTHING?", "kicker": "THE DEFAULT", "theme": "charge", "voice": "If you do nothing, your card can be charged under the terms you agreed to."},
+    {"headline": "FIND CANCEL", "kicker": "THE FRICTION", "theme": "cancel", "voice": "And on some websites, finding the cancel button is harder than signing up."},
+    {"headline": "CHECK THREE", "kicker": "THE SAFETY RULE", "theme": "checklist", "voice": "Before you start, check the real price, the renewal date, and exactly how to cancel."},
+    {"headline": "SAVE YOUR CASH", "kicker": "UNDER THE CLICK", "theme": "outro", "voice": "A thirty-second check can prevent a surprise bill. That's what's under the click."}
+  ]
+}
+
