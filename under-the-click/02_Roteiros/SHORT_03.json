@@ -1,0 +1,15 @@
+{
+  "channel": "UNDER THE CLICK",
+  "title": "The Screenshot That Could Save Your Subscription",
+  "format": "short",
+  "language": "en-US",
+  "voice": "am_michael",
+  "segments": [
+    {"headline": "CANCELED?", "kicker": "DON'T GUESS", "theme": "cancel", "voice": "Deleting a subscription app doesn't always stop the billing."},
+    {"headline": "CHECK BILLING", "kicker": "THE RIGHT PLACE", "theme": "charge", "voice": "Open your account or app store subscriptions and find the actual cancellation control."},
+    {"headline": "SAVE PROOF", "kicker": "ONE SCREENSHOT", "theme": "receipt", "voice": "Keep the confirmation email or a screenshot showing your cancellation."},
+    {"headline": "WATCH THE BILL", "kicker": "THE FINAL CHECK", "theme": "checklist", "voice": "Then check your statement after the renewal date for charges you didn't expect."},
+    {"headline": "STAY SHARP", "kicker": "UNDER THE CLICK", "theme": "outro", "voice": "Small habits can prevent expensive surprises."}
+  ]
+}
+
