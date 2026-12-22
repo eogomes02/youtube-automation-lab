@@ -1,0 +1,15 @@
+{
+  "channel": "UNDER THE CLICK",
+  "title": "Why Is Canceling So Hard?",
+  "format": "short",
+  "language": "en-US",
+  "voice": "am_michael",
+  "segments": [
+    {"headline": "TWO TAPS IN", "kicker": "THE SIGNUP", "theme": "trial", "voice": "Some services let you subscribe in two taps."},
+    {"headline": "SIX TAPS OUT?", "kicker": "THE CANCELLATION", "theme": "cancel", "voice": "But canceling can send you through several menus and confirmation screens."},
+    {"headline": "FRICTION", "kicker": "THE DESIGN", "theme": "timer", "voice": "Consumer researchers call manipulative interfaces dark patterns. Extra friction can discourage people from leaving."},
+    {"headline": "CHECK THE PATH", "kicker": "BEFORE YOU PAY", "theme": "checklist", "voice": "Before starting a trial, find the cancellation instructions and save your confirmation."},
+    {"headline": "LOOK DEEPER", "kicker": "UNDER THE CLICK", "theme": "outro", "voice": "The full explanation is on Under The Click."}
+  ]
+}
+
